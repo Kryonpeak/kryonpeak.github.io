@@ -7,8 +7,8 @@
   <meta name="description" content="Explore KryonPeak's live website concepts by industry, specialty and project. Preview original websites built for medical practices and consulting businesses.">
   <meta name="theme-color" content="#1f2723">
   <link rel="canonical" href="https://kryonpeak.github.io/">
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/gallery.js" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <script src="/gallery.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#projects">Skip to projects</a>
@@ -36,19 +36,24 @@
     </section>
     <section id="projects" class="shell catalog">
       <div class="catalog-heading">
-        <div><h2>Explore the collection</h2><p>Browse by sector or search for a specific project.</p></div>
+        <div><h2>Explore the collection</h2><p>Browse by sector or search for a specific project. Starting prices reflect custom website development.</p></div>
         <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search websites…" aria-label="Search titles, categories and descriptions" autocomplete="off"></label>
       </div>
       <div class="filter-bar">
         <div class="filters" id="filters" aria-label="Filter by category"></div>
         <div class="sort-wrap">
           <label for="sort">Sort by</label>
-          <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="name">A–Z</option></select>
+          <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="name">A–Z</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select>
         </div>
       </div>
       <p class="results" id="results" role="status" aria-live="polite">Loading website concepts…</p>
       <div id="grid" class="project-grid"></div>
       <div id="empty" class="empty" hidden><h3>No websites found</h3><p>Try a different search or category.</p><button id="reset" type="button" class="secondary">Clear filters</button></div>
+      <section class="offer-note" aria-labelledby="offer-heading">
+        <div class="offer-intro"><h3 id="offer-heading">Choose the right scope.</h3><p>Every concept is a starting point for your own business, not a fixed template. Final quotes depend on your pages, functionality and requirements.</p></div>
+        <div class="offer-option"><h4>Website only</h4><p>Custom design, development, responsive layout and technical SEO foundations.</p></div>
+        <div class="offer-option"><h4>Website + visibility</h4><p>Website development with ongoing SEO and Google Business Profile support, where relevant. Quoted separately.</p></div>
+      </section>
       <noscript><p>Enable JavaScript to search and preview the collection. <a href="/nacre-demo/">NACRE Dental</a> · <a href="/trame-demo/">TRAME ERP</a></p></noscript>
     </section>
   </main>
