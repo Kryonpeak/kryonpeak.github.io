@@ -16,7 +16,19 @@
     "url": "/nacre-demo/",
     "thumbnail": "/previews/nacre.jpg",
     "thumbnailAlt": "NACRE dental website homepage with ivory typography, teal accents and a dentist portrait",
-    "startingPriceMad": 10000
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Cabinet dentaire",
+      "category": "Santé & médical",
+      "specialty": "Dentisterie",
+      "description": "Un concept de cabinet dentaire pluridisciplinaire avec des pages dédiées aux soins, un blog éditorial, une recherche interne et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "Soins dentaires",
+        "SEO local",
+        "Prise de rendez-vous"
+      ],
+      "thumbnailAlt": "Page d’accueil du site dentaire NACRE, aux accents bleu-vert et ivoire, avec le portrait d’une dentiste"
+    }
   },
   {
     "id": "trame",
@@ -35,6 +47,18 @@
     "url": "/trame-demo/",
     "thumbnail": "/previews/trame.jpg",
     "thumbnailAlt": "TRAME ERP website with editorial typography, terracotta accents and a warehouse photograph",
-    "startingPriceMad": 15000
+    "startingPriceMad": 15000,
+    "fr": {
+      "subtitle": "Conseil et intégration ERP",
+      "category": "Logiciels & conseil",
+      "specialty": "ERP",
+      "description": "Un concept de cabinet de conseil ERP pour les entreprises marocaines, avec des pages sectorielles et des solutions, un explorateur interactif des processus et un questionnaire de cadrage de projet.",
+      "tags": [
+        "ERP",
+        "B2B",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil du site TRAME ERP avec une typographie éditoriale, des accents terracotta et une photographie d’entrepôt"
+    }
   }
 ]

@@ -1,75 +1,81 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Website Concepts — KryonPeak</title>
-  <meta name="description" content="Explore KryonPeak's live website concepts by industry, specialty and project. Preview original websites built for medical practices and consulting businesses.">
+  <title>Concepts de sites web — KryonPeak</title>
+  <meta name="description" content="Découvrez les concepts de sites web KryonPeak par secteur et spécialité. Explorez des sites originaux en direct et leurs tarifs indicatifs.">
   <meta name="theme-color" content="#1f2723">
   <link rel="canonical" href="https://kryonpeak.github.io/">
-  <link rel="stylesheet" href="/styles.css?v=2">
-  <script src="/gallery.js?v=2" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=3">
+  <script src="/gallery.js?v=3" defer></script>
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <a class="skip" href="#projects" data-i18n="skip">Aller aux projets</a>
   <header class="site-header">
     <div class="shell nav">
-      <a class="brand" href="/" aria-label="KryonPeak home"><span class="brand-mark">K</span><span>Kryon<span class="peak">Peak</span><span class="brand-period">.</span></span></a>
-      <a class="nav-link" href="#projects">Browse websites <span aria-hidden="true">↘</span></a>
+      <a class="brand" href="/" data-i18n-aria="home" aria-label="Accueil KryonPeak"><span class="brand-mark">K</span><span>Kryon<span class="peak">Peak</span><span class="brand-period">.</span></span></a>
+      <div class="nav-actions">
+        <a class="nav-link" href="#projects" data-i18n-aria="browse" aria-label="Voir les sites"><span class="nav-text" data-i18n="browse">Voir les sites</span><span aria-hidden="true">↘</span></a>
+        <div class="language-toggle" role="group" data-i18n-aria="language" aria-label="Langue">
+          <button type="button" id="lang-fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button>
+          <button type="button" id="lang-en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+      </div>
     </div>
   </header>
   <main>
     <section class="hero">
       <div class="shell hero-inner">
         <div>
-          <p class="eyebrow"><span></span> Website concept library</p>
-          <h1>Real websites.<br><em>Imagined businesses.</em></h1>
-          <p class="hero-copy">Explore original website concepts across industries. Discover the design, browse every page, and experience each site live.</p>
+          <p class="eyebrow"><span></span><span class="eyebrow-text" data-i18n="eyebrow">Bibliothèque de concepts web</span></p>
+          <h1><span data-i18n="heroTitle">Des sites réels.</span><br><em data-i18n="heroSubtitle">Des entreprises fictives.</em></h1>
+          <p class="hero-copy" data-i18n="heroCopy">Explorez des concepts de sites web originaux dans différents secteurs. Découvrez leur design, parcourez leurs pages et testez chaque site en direct.</p>
         </div>
-        <div class="hero-stat" aria-label="Portfolio overview">
+        <div class="hero-stat" data-i18n-aria="overview" aria-label="Aperçu du portfolio">
           <span class="stat-count" id="project-count">—</span>
-          <span>Live website concepts</span>
+          <span data-i18n="liveConcepts">Concepts de sites en ligne</span>
           <span class="stat-divider"></span>
-          <span id="category-count">Explore by industry</span>
+          <span id="category-count">Explorez par secteur</span>
         </div>
       </div>
     </section>
     <section id="projects" class="shell catalog">
       <div class="catalog-heading">
-        <div><h2>Explore the collection</h2><p>Browse by sector or search for a specific project. Starting prices reflect custom website development.</p></div>
-        <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search websites…" aria-label="Search titles, categories and descriptions" autocomplete="off"></label>
+        <div><h2 data-i18n="collection">Explorez la collection</h2><p data-i18n="collectionCopy">Parcourez les secteurs ou recherchez un projet. Les tarifs de départ correspondent à un site sur mesure.</p></div>
+        <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Rechercher un site…" data-i18n-placeholder="searchPlaceholder" data-i18n-aria="searchAria" aria-label="Rechercher par titre, catégorie ou description" autocomplete="off"></label>
       </div>
       <div class="filter-bar">
-        <div class="filters" id="filters" aria-label="Filter by category"></div>
+        <div class="filters" id="filters" data-i18n-aria="filterAria" aria-label="Filtrer par catégorie"></div>
         <div class="sort-wrap">
-          <label for="sort">Sort by</label>
-          <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="name">A–Z</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select>
+          <label for="sort" data-i18n="sortBy">Trier par</label>
+          <select id="sort"><option value="newest" data-i18n="newest">Plus récent</option><option value="oldest" data-i18n="oldest">Plus ancien</option><option value="name">A–Z</option><option value="price-asc" data-i18n="priceAsc">Prix croissant</option><option value="price-desc" data-i18n="priceDesc">Prix décroissant</option></select>
         </div>
       </div>
-      <p class="results" id="results" role="status" aria-live="polite">Loading website concepts…</p>
+      <p class="results" id="results" role="status" aria-live="polite">Chargement des concepts…</p>
       <div id="grid" class="project-grid"></div>
-      <div id="empty" class="empty" hidden><h3>No websites found</h3><p>Try a different search or category.</p><button id="reset" type="button" class="secondary">Clear filters</button></div>
+      <div id="empty" class="empty" hidden><h3 data-i18n="emptyTitle">Aucun site trouvé</h3><p data-i18n="emptyCopy">Essayez une autre recherche ou catégorie.</p><button id="reset" type="button" class="secondary" data-i18n="clear">Effacer les filtres</button></div>
       <section class="offer-note" aria-labelledby="offer-heading">
-        <div class="offer-intro"><h3 id="offer-heading">Choose the right scope.</h3><p>Every concept is a starting point for your own business, not a fixed template. Final quotes depend on your pages, functionality and requirements.</p></div>
-        <div class="offer-option"><h4>Website only</h4><p>Custom design, development, responsive layout and technical SEO foundations.</p></div>
-        <div class="offer-option"><h4>Website + visibility</h4><p>Website development with ongoing SEO and Google Business Profile support, where relevant. Quoted separately.</p></div>
+        <div class="offer-intro"><h3 id="offer-heading" data-i18n="offerHeading">Choisissez la formule adaptée.</h3><p data-i18n="offerCopy">Chaque concept est un point de départ pour votre entreprise, pas un modèle figé. Le devis final dépend des pages, fonctionnalités et besoins de votre projet.</p></div>
+        <div class="offer-option"><h4 data-i18n="websiteOnly">Site web seul</h4><p data-i18n="websiteOnlyCopy">Design sur mesure, développement, adaptation mobile et bases du référencement technique.</p></div>
+        <div class="offer-option"><h4 data-i18n="websiteVisibility">Site web + visibilité</h4><p data-i18n="websiteVisibilityCopy">Développement du site avec accompagnement SEO continu et Google Business Profile selon vos besoins. Sur devis séparé.</p></div>
       </section>
-      <noscript><p>Enable JavaScript to search and preview the collection. <a href="/nacre-demo/">NACRE Dental</a> · <a href="/trame-demo/">TRAME ERP</a></p></noscript>
+      <noscript><p>Activez JavaScript pour rechercher et prévisualiser les sites. <a href="/nacre-demo/">NACRE</a> · <a href="/trame-demo/">TRAME ERP</a></p></noscript>
     </section>
   </main>
-  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="/"><span class="brand-mark">K</span><span>KryonPeak.</span></a><p>Original website concepts. All demos use fictional businesses.</p><a href="#projects">Back to collection ↑</a></div></footer>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="/"><span class="brand-mark">K</span><span>KryonPeak.</span></a><p data-i18n="footer">Concepts web originaux. Toutes les démos présentent des entreprises fictives.</p><a href="#projects" data-i18n="back">Retour à la collection ↑</a></div></footer>
   <dialog id="preview-dialog" aria-labelledby="preview-title">
     <div class="preview-top">
       <div class="preview-ident"><span class="preview-kicker" id="preview-category"></span><h2 id="preview-title"></h2></div>
       <div class="preview-actions">
-        <div class="device-toggle" role="group" aria-label="Preview device"><button type="button" id="desktop" aria-pressed="true">Desktop</button><button type="button" id="mobile" aria-pressed="false">Mobile</button></div>
-        <a id="open-preview" target="_blank" rel="noopener" class="primary preview-open">Open website ↗</a>
-        <button id="close-preview" class="close" type="button" aria-label="Close preview">×</button>
+        <div class="device-toggle" role="group" data-i18n-aria="device" aria-label="Appareil de prévisualisation"><button type="button" id="desktop" aria-pressed="true" data-i18n="desktop">Ordinateur</button><button type="button" id="mobile" aria-pressed="false" data-i18n="mobile">Mobile</button></div>
+        <a id="open-preview" target="_blank" rel="noopener" class="primary preview-open" data-i18n="openWebsite">Ouvrir le site ↗</a>
+        <button id="close-preview" class="close" type="button" aria-label="Fermer l’aperçu" data-i18n-aria="closePreview">×</button>
       </div>
     </div>
     <div id="preview-body" class="preview-body">
       <div class="frame-address"><span class="frame-dot"></span><span id="preview-url"></span></div>
-      <iframe id="preview-frame" title="Live website preview" loading="lazy"></iframe>
+      <iframe id="preview-frame" title="Aperçu du site en direct" loading="lazy"></iframe>
     </div>
   </dialog>
 </body>
