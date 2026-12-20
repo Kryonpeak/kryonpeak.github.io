@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Concepts — KryonPeak</title>
+  <meta name="description" content="Explore KryonPeak's live website concepts by industry, specialty and project. Preview original websites built for medical practices and consulting businesses.">
+  <meta name="theme-color" content="#1f2723">
+  <link rel="canonical" href="https://kryonpeak.github.io/">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="/" aria-label="KryonPeak home"><span class="brand-mark">K</span><span>Kryon<span class="peak">Peak</span><span class="brand-period">.</span></span></a>
+      <a class="nav-link" href="#projects">Browse websites <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="shell hero-inner">
+        <div>
+          <p class="eyebrow"><span></span> Website concept library</p>
+          <h1>Real websites.<br><em>Imagined businesses.</em></h1>
+          <p class="hero-copy">Explore original website concepts across industries. Discover the design, browse every page, and experience each site live.</p>
+        </div>
+        <div class="hero-stat" aria-label="Portfolio overview">
+          <span class="stat-count" id="project-count">—</span>
+          <span>Live website concepts</span>
+          <span class="stat-divider"></span>
+          <span id="category-count">Explore by industry</span>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="shell catalog">
+      <div class="catalog-heading">
+        <div><h2>Explore the collection</h2><p>Browse by sector or search for a specific project.</p></div>
+        <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search websites…" aria-label="Search titles, categories and descriptions" autocomplete="off"></label>
+      </div>
+      <div class="filter-bar">
+        <div class="filters" id="filters" aria-label="Filter by category"></div>
+        <div class="sort-wrap">
+          <label for="sort">Sort by</label>
+          <select id="sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="name">A–Z</option></select>
+        </div>
+      </div>
+      <p class="results" id="results" role="status" aria-live="polite">Loading website concepts…</p>
+      <div id="grid" class="project-grid"></div>
+      <div id="empty" class="empty" hidden><h3>No websites found</h3><p>Try a different search or category.</p><button id="reset" type="button" class="secondary">Clear filters</button></div>
+      <noscript><p>Enable JavaScript to search and preview the collection. <a href="/nacre-demo/">NACRE Dental</a> · <a href="/trame-demo/">TRAME ERP</a></p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="/"><span class="brand-mark">K</span><span>KryonPeak.</span></a><p>Original website concepts. All demos use fictional businesses.</p><a href="#projects">Back to collection ↑</a></div></footer>
+  <dialog id="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-top">
+      <div class="preview-ident"><span class="preview-kicker" id="preview-category"></span><h2 id="preview-title"></h2></div>
+      <div class="preview-actions">
+        <div class="device-toggle" role="group" aria-label="Preview device"><button type="button" id="desktop" aria-pressed="true">Desktop</button><button type="button" id="mobile" aria-pressed="false">Mobile</button></div>
+        <a id="open-preview" target="_blank" rel="noopener" class="primary preview-open">Open website ↗</a>
+        <button id="close-preview" class="close" type="button" aria-label="Close preview">×</button>
+      </div>
+    </div>
+    <div id="preview-body" class="preview-body">
+      <div class="frame-address"><span class="frame-dot"></span><span id="preview-url"></span></div>
+      <iframe id="preview-frame" title="Live website preview" loading="lazy"></iframe>
+    </div>
+  </dialog>
+</body>
+</html>

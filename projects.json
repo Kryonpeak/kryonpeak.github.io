@@ -1,0 +1,30 @@
+[
+  {
+    "id": "nacre",
+    "title": "NACRE",
+    "subtitle": "Dental practice",
+    "category": "Medical & Healthcare",
+    "specialty": "Dentistry",
+    "description": "A multidisciplinary dental practice concept with dedicated treatment pages, an editorial blog, internal search, and a simulated appointment journey.",
+    "tags": ["Dental care", "Local SEO", "Appointment flow"],
+    "pages": 42,
+    "published": "2026-12-17",
+    "url": "/nacre-demo/",
+    "thumbnail": "/previews/nacre.jpg",
+    "thumbnailAlt": "NACRE dental website homepage with ivory typography, teal accents and a dentist portrait"
+  },
+  {
+    "id": "trame",
+    "title": "TRAME ERP",
+    "subtitle": "ERP consulting & integration",
+    "category": "Software & Consulting",
+    "specialty": "ERP",
+    "description": "An ERP consulting concept for Moroccan businesses, with industry and solution pages, an interactive process explorer, and a project scoping questionnaire.",
+    "tags": ["ERP", "B2B", "Interactive tools"],
+    "pages": 34,
+    "published": "2026-12-20",
+    "url": "/trame-demo/",
+    "thumbnail": "/previews/trame.jpg",
+    "thumbnailAlt": "TRAME ERP website with editorial typography, terracotta accents and a warehouse photograph"
+  }
+]

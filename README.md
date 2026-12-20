@@ -1,2 +1,21 @@
-# kryonpeak.github.io
-KryonPeak — website concept and demo portfolio.
+# KryonPeak website concept gallery
+
+Public organization homepage: https://kryonpeak.github.io/
+
+The homepage is static HTML, CSS and vanilla JavaScript hosted on GitHub Pages. It does not require a build, framework, database or API token. The private source repositories and demo deployment repositories are separate.
+
+## Add a future website
+
+1. Deploy the compiled demo to its own **public** `Kryonpeak/<name>-demo` repository and enable GitHub Pages. Keep its original source repository private.
+2. Test the demo at `https://kryonpeak.github.io/<name>-demo/`.
+3. Capture the published homepage and add the screenshot to `previews/<name>.jpg`.
+4. Append one record to `projects.json` using the existing records as a template. Supply a unique id, title, subtitle, category, specialty, description, featured tags, page count, ISO publication date, project path, thumbnail and alt text.
+5. Commit both changes to the `main` branch of this repository. The directory will republish from GitHub Pages. The gallery derives the category filters, counts, search index and ordering from this file; no HTML or CSS changes are required.
+
+The homepage intentionally lists only explicitly added concepts, not every public repository in the organization. All demo paths must be same-origin and end in `-demo/`. This prevents an accidental publication of unrelated projects. Preview screenshots are optional; if omitted, a title card is shown.
+
+## Catalog fields
+
+See `projects.json`. Categories and tags are strings. Future categories appear automatically. Search matches the title, subtitle, sector, specialty, description and tags. The gallery supports sharing search/filter URLs and interactive desktop/mobile previews in an iframe, with a separate full-site link.
+
+Keep the demos in demonstration mode (do not collect real personal data).
