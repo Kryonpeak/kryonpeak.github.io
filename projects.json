@@ -60,5 +60,36 @@
       ],
       "thumbnailAlt": "Page d’accueil du site TRAME ERP avec une typographie éditoriale, des accents terracotta et une photographie d’entrepôt"
     }
+  },
+  {
+    "id": "aster",
+    "title": "ASTER Vision",
+    "subtitle": "Ophthalmology practice",
+    "category": "Medical & Healthcare",
+    "specialty": "Ophthalmology",
+    "description": "An ophthalmology practice concept in Tangier with dedicated eye-care and examination pages, an interactive eye anatomy explorer, educational articles, and a simulated appointment flow.",
+    "tags": [
+      "Eye care",
+      "Local SEO",
+      "Interactive anatomy"
+    ],
+    "pages": 35,
+    "published": "2026-12-21",
+    "url": "/aster-demo/",
+    "thumbnail": "/previews/aster.jpg",
+    "thumbnailAlt": "ASTER Vision ophthalmology homepage, with a cobalt-blue and white design and an illustrative eye examination",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Cabinet d’ophtalmologie",
+      "category": "Santé & médical",
+      "specialty": "Ophtalmologie",
+      "description": "Un concept de cabinet d’ophtalmologie à Tanger avec des pages dédiées aux soins et examens visuels, un explorateur interactif de l’anatomie de l’œil, des articles éducatifs et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "Santé visuelle",
+        "SEO local",
+        "Anatomie interactive"
+      ],
+      "thumbnailAlt": "Page d’accueil ASTER Vision, aux couleurs bleu cobalt et blanc, avec une scène illustrative de consultation ophtalmologique"
+    }
   }
 ]
