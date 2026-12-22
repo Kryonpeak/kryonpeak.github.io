@@ -122,5 +122,36 @@
       ],
       "thumbnailAlt": "Page d’accueil MÉRIDIEN GTM, fond prune, typographie ivoire et schéma en trois parties : marché, offre et trajectoire"
     }
+  },
+  {
+    "id": "axone",
+    "title": "AXONE Neurochirurgie",
+    "subtitle": "Neurosurgery practice",
+    "category": "Medical & Healthcare",
+    "specialty": "Neurosurgery",
+    "description": "A neurosurgery practice concept in Agadir with dedicated spine, cranial and peripheral nerve expertise pages, an interactive anatomy navigator, patient and referring-physician resources, and a simulated appointment journey.",
+    "tags": [
+      "Neurosurgery",
+      "Local SEO",
+      "Interactive anatomy"
+    ],
+    "pages": 34,
+    "published": "2026-12-22",
+    "url": "/axone-demo/",
+    "thumbnail": "/previews/axone.jpg",
+    "thumbnailAlt": "AXONE Neurochirurgie homepage with navy and limestone tones, editorial serif typography and a fictional specialist consultation",
+    "startingPriceMad": 8500,
+    "fr": {
+      "subtitle": "Cabinet de neurochirurgie",
+      "category": "Santé & médical",
+      "specialty": "Neurochirurgie",
+      "description": "Un concept de cabinet de neurochirurgie à Agadir avec des pages dédiées au rachis, à la neurochirurgie crânienne et aux nerfs périphériques, un explorateur anatomique interactif, des ressources pour les patients et les médecins correspondants et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "Neurochirurgie",
+        "SEO local",
+        "Anatomie interactive"
+      ],
+      "thumbnailAlt": "Page d’accueil AXONE Neurochirurgie aux couleurs bleu nuit et pierre claire, avec une typographie éditoriale et une scène fictive de consultation"
+    }
   }
 ]
