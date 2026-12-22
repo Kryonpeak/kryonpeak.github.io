@@ -16,7 +16,7 @@
     "url": "/nacre-demo/",
     "thumbnail": "/previews/nacre.jpg",
     "thumbnailAlt": "NACRE dental website homepage with ivory typography, teal accents and a dentist portrait",
-    "startingPriceMad": 8000,
+    "startingPriceMad": 10000,
     "fr": {
       "subtitle": "Cabinet dentaire",
       "category": "Santé & médical",
@@ -47,7 +47,7 @@
     "url": "/trame-demo/",
     "thumbnail": "/previews/trame.jpg",
     "thumbnailAlt": "TRAME ERP website with editorial typography, terracotta accents and a warehouse photograph",
-    "startingPriceMad": 15000,
+    "startingPriceMad": 10000,
     "fr": {
       "subtitle": "Conseil et intégration ERP",
       "category": "Logiciels & conseil",
@@ -78,7 +78,7 @@
     "url": "/aster-demo/",
     "thumbnail": "/previews/aster.jpg",
     "thumbnailAlt": "ASTER Vision ophthalmology homepage, with a cobalt-blue and white design and an illustrative eye examination",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 85000,
     "fr": {
       "subtitle": "Cabinet d’ophtalmologie",
       "category": "Santé & médical",
@@ -109,7 +109,7 @@
     "url": "/meridien-demo/",
     "thumbnail": "/previews/meridien.jpg",
     "thumbnailAlt": "MÉRIDIEN GTM homepage with a deep plum background, ivory typography, and a three-part market, offer and trajectory diagram",
-    "startingPriceMad": 15000,
+    "startingPriceMad": 12000,
     "fr": {
       "subtitle": "Conseil en stratégie go-to-market B2B",
       "category": "Logiciels & conseil",
