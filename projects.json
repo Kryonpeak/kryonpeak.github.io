@@ -91,5 +91,36 @@
       ],
       "thumbnailAlt": "Page d’accueil ASTER Vision, aux couleurs bleu cobalt et blanc, avec une scène illustrative de consultation ophtalmologique"
     }
+  },
+  {
+    "id": "meridien",
+    "title": "MÉRIDIEN GTM",
+    "subtitle": "B2B go-to-market consulting",
+    "category": "Software & Consulting",
+    "specialty": "GTM strategy",
+    "description": "A B2B go-to-market strategy consultancy concept for technology businesses, with expertise, growth-stage and sector pages, an interactive positioning framework and project planning checklist.",
+    "tags": [
+      "Go-to-market",
+      "B2B strategy",
+      "Interactive tools"
+    ],
+    "pages": 28,
+    "published": "2026-12-22",
+    "url": "/meridien-demo/",
+    "thumbnail": "/previews/meridien.jpg",
+    "thumbnailAlt": "MÉRIDIEN GTM homepage with a deep plum background, ivory typography, and a three-part market, offer and trajectory diagram",
+    "startingPriceMad": 15000,
+    "fr": {
+      "subtitle": "Conseil en stratégie go-to-market B2B",
+      "category": "Logiciels & conseil",
+      "specialty": "Stratégie GTM",
+      "description": "Un concept de cabinet de conseil en stratégie go-to-market B2B pour les entreprises technologiques, avec des pages d’expertises, d’étapes de croissance et de secteurs, un cadre de positionnement interactif et une checklist de cadrage de projet.",
+      "tags": [
+        "Go-to-market",
+        "Stratégie B2B",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil MÉRIDIEN GTM, fond prune, typographie ivoire et schéma en trois parties : marché, offre et trajectoire"
+    }
   }
 ]

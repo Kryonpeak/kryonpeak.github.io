@@ -27,3 +27,7 @@ Prices are indicative starting prices for a custom website, not fixed quotes. On
 ## Languages
 
 French is the default for new visitors. Visitors can switch between French and English, and their choice is remembered locally. English project fields are the top-level catalog fields, and each project's `fr` object supplies French translations for subtitle, category, specialty, description, tags and thumbnailAlt. Keep the top-level category consistent across projects in the same sector; it is the stable filter key. Both languages are searchable, and WhatsApp inquiries are generated in the selected language. The standalone demos retain their own original language and content.
+
+## Manual catalog editor
+
+Open https://kryonpeak.github.io/admin/ to manage starting prices in MAD and French/English tags for any catalog entry. The editor reads the current catalog, preserves other fields, previews edits, and checks whether the published catalog changed before preparing a JSON replacement. Copy or download the prepared file, open the linked GitHub editor, replace the entire contents of `projects.json`, and commit to main. GitHub Pages republishes automatically. Re-check that no new commits have occurred before saving. There is no private admin server or token on GitHub Pages: the editor is publicly accessible but only an authorized GitHub contributor can publish. The page is not linked from the public gallery and requests no indexing.
