@@ -153,5 +153,36 @@
       ],
       "thumbnailAlt": "Page d’accueil AXONE Neurochirurgie aux couleurs bleu nuit et pierre claire, avec une typographie éditoriale et une scène fictive de consultation"
     }
+  },
+  {
+    "id": "relais",
+    "title": "RELAIS CRM",
+    "subtitle": "CRM & Revenue Operations consulting",
+    "category": "Software & Consulting",
+    "specialty": "CRM & RevOps",
+    "description": "A fictional CRM and Revenue Operations consulting studio in Casablanca, with strategy, integration, RevOps and adoption service pages, an interactive platform comparison tool, six resource articles and a simulated project brief.",
+    "tags": [
+      "CRM",
+      "Revenue Operations",
+      "Interactive tools"
+    ],
+    "pages": 34,
+    "published": "2026-12-23",
+    "url": "/relais-demo/",
+    "thumbnail": "/previews/relais.jpg",
+    "thumbnailAlt": "RELAIS CRM homepage with ivory and forest-green tones, lime accents and an interactive sales journey diagram",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Conseil CRM et Revenue Operations",
+      "category": "Logiciels & conseil",
+      "specialty": "CRM & RevOps",
+      "description": "Un concept de studio de conseil CRM et Revenue Operations à Casablanca, avec des pages dédiées à la stratégie, à l’intégration, aux opérations commerciales et à l’adoption, un comparateur interactif de plateformes, six articles et une simulation de cadrage de projet.",
+      "tags": [
+        "CRM",
+        "Revenue Operations",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil RELAIS CRM aux tons ivoire et vert forêt, avec des accents citron vert et un schéma interactif du parcours commercial"
+    }
   }
 ]
