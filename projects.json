@@ -184,5 +184,36 @@
       ],
       "thumbnailAlt": "Page d’accueil RELAIS CRM aux tons ivoire et vert forêt, avec des accents citron vert et un schéma interactif du parcours commercial"
     }
+  },
+  {
+    "id": "orbe",
+    "title": "ORBE Gastroentérologie",
+    "subtitle": "Gastroenterology practice",
+    "category": "Medical & Healthcare",
+    "specialty": "Gastroenterology",
+    "description": "A fictional gastroenterology and hepatology practice concept in Fès with digestive health and examination pages, an interactive examination guide, a searchable digestive glossary, a consultation checklist and a simulated appointment journey.",
+    "tags": [
+      "Gastroenterology",
+      "Local SEO",
+      "Interactive tools"
+    ],
+    "pages": 30,
+    "published": "2026-12-24",
+    "url": "/orbe-demo/",
+    "thumbnail": "/previews/orbe.jpg",
+    "thumbnailAlt": "ORBE Gastroentérologie homepage with ivory and terracotta tones, editorial serif typography and an illustrative consultation scene",
+    "startingPriceMad": 8500,
+    "fr": {
+      "subtitle": "Cabinet de gastroentérologie",
+      "category": "Santé & médical",
+      "specialty": "Gastroentérologie",
+      "description": "Un concept de cabinet fictif de gastroentérologie et d’hépatologie à Fès, avec des pages consacrées à la santé digestive et aux examens, un guide interactif des examens, un glossaire digestif avec recherche, une liste de préparation à la consultation et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "Gastroentérologie",
+        "SEO local",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil ORBE Gastroentérologie aux tons ivoire et terracotta, avec une typographie éditoriale et une scène illustrative de consultation"
+    }
   }
 ]
