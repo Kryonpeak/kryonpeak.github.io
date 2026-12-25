@@ -215,5 +215,36 @@
       ],
       "thumbnailAlt": "Page d’accueil ORBE Gastroentérologie aux tons ivoire et terracotta, avec une typographie éditoriale et une scène illustrative de consultation"
     }
+  },
+  {
+    "id": "echelle",
+    "title": "ÉCHELLE Data & BI",
+    "subtitle": "Data analytics & business intelligence consulting",
+    "category": "Software & Consulting",
+    "specialty": "Data & BI",
+    "description": "A fictional data analytics and BI consulting studio in Rabat, with pages covering data strategy, engineering, reporting and adoption, an interactive reporting dashboard, a KPI dictionary builder, a data pipeline explorer, six articles and a simulated project brief.",
+    "tags": [
+      "Business Intelligence",
+      "Data Analytics",
+      "Interactive dashboards"
+    ],
+    "pages": 34,
+    "published": "2026-12-25",
+    "url": "/echelle-demo/",
+    "thumbnail": "/previews/echelle.jpg",
+    "thumbnailAlt": "ÉCHELLE Data & BI homepage with chalk-white and violet tones, bold typography and a data transformation diagram with table and bar chart",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Conseil Data Analytics et Business Intelligence",
+      "category": "Logiciels & conseil",
+      "specialty": "Data & BI",
+      "description": "Un concept de cabinet fictif de conseil Data Analytics et Business Intelligence à Rabat, avec des pages de stratégie data, d’ingénierie, de reporting et d’accompagnement, un tableau de bord interactif, un dictionnaire de KPI, un explorateur du parcours de la donnée, six articles et un brief projet simulé.",
+      "tags": [
+        "Business Intelligence",
+        "Analyse de données",
+        "Tableaux de bord interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil ÉCHELLE Data & BI aux tons blanc craie et violet, avec une typographie affirmée et un schéma de transformation des données associant tableau et graphique"
+    }
   }
 ]
