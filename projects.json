@@ -246,5 +246,67 @@
       ],
       "thumbnailAlt": "Page d’accueil ÉCHELLE Data & BI aux tons blanc craie et violet, avec une typographie affirmée et un schéma de transformation des données associant tableau et graphique"
     }
+  },
+  {
+    "id": "sona",
+    "title": "SONA ORL",
+    "subtitle": "Ear, nose & throat practice",
+    "category": "Medical & Healthcare",
+    "specialty": "ENT (Otolaryngology)",
+    "description": "A fictional ENT practice concept in Tetouan, with five consultation domains, a searchable consultation explorer, practical preparation checklist, educational articles and a simulated appointment journey.",
+    "tags": [
+      "ENT",
+      "Local SEO",
+      "Appointment flow"
+    ],
+    "pages": 32,
+    "published": "2026-12-26",
+    "url": "/sona-demo/",
+    "thumbnail": "/previews/sona.jpg",
+    "thumbnailAlt": "SONA ENT practice homepage with ivory tones, terracotta accents, editorial serif typography and an illustrative consultation scene",
+    "startingPriceMad": 8500,
+    "fr": {
+      "subtitle": "Cabinet d’otorhinolaryngologie",
+      "category": "Santé & médical",
+      "specialty": "ORL",
+      "description": "Un concept de cabinet fictif d’ORL à Tétouan, avec cinq domaines de consultation, un explorateur de consultations avec recherche, une liste de préparation pratique, des articles éducatifs et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "ORL",
+        "SEO local",
+        "Prise de rendez-vous"
+      ],
+      "thumbnailAlt": "Page d’accueil SONA ORL aux tons ivoire et terracotta, avec une typographie éditoriale et une scène illustrative de consultation"
+    }
+  },
+  {
+    "id": "metris",
+    "title": "MÉTRIS Laboratoire",
+    "subtitle": "Medical testing laboratory",
+    "category": "Medical & Healthcare",
+    "specialty": "Medical laboratory",
+    "description": "A fictional medical testing laboratory concept in Marrakech, with a searchable catalogue of 18 analyses across six domains, practical visit preparation, educational articles and an illustrative results-access journey without patient data.",
+    "tags": [
+      "Medical laboratory",
+      "Searchable catalogue",
+      "Interactive tools"
+    ],
+    "pages": 37,
+    "published": "2026-12-26",
+    "url": "/metris-demo/",
+    "thumbnail": "/previews/metris.jpg",
+    "thumbnailAlt": "MÉTRIS laboratory homepage with teal and white tones, a photograph of sample tubes and a searchable analysis catalogue",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Laboratoire d’analyses médicales",
+      "category": "Santé & médical",
+      "specialty": "Biologie médicale",
+      "description": "Un concept de laboratoire fictif d’analyses médicales à Marrakech, avec un catalogue de 18 analyses réparties en six domaines, une recherche interactive, une liste de préparation à la visite, des articles éducatifs et une simulation d’accès aux résultats sans collecte de données patient.",
+      "tags": [
+        "Laboratoire médical",
+        "Catalogue avec recherche",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil MÉTRIS aux tons bleu-vert et blanc, avec un visuel de tubes d’échantillons et une recherche d’analyses"
+    }
   }
 ]
