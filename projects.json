@@ -308,5 +308,36 @@
       ],
       "thumbnailAlt": "Page d’accueil MÉTRIS aux tons bleu-vert et blanc, avec un visuel de tubes d’échantillons et une recherche d’analyses"
     }
+  },
+  {
+    "id": "jonction",
+    "title": "JONCTION",
+    "subtitle": "Systems integration & automation consulting",
+    "category": "Software & Consulting",
+    "specialty": "Systems integration & automation",
+    "description": "A fictional systems integration and automation consultancy in Tangier, with four expertise domains, an interactive ERP–CRM–e-commerce flow explorer, a manual versus target workflow comparison, three articles and a local three-step project brief.",
+    "tags": [
+      "Systems integration",
+      "Automation",
+      "Interactive tools"
+    ],
+    "pages": 27,
+    "published": "2026-12-27",
+    "url": "/jonction-demo/",
+    "thumbnail": "/previews/jonction.jpg",
+    "thumbnailAlt": "JONCTION homepage with ivory and navy tones, cobalt accents and a blueprint diagram connecting ERP, CRM, e-commerce and external APIs",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Conseil en intégration et automatisation des systèmes",
+      "category": "Logiciels & conseil",
+      "specialty": "Intégration SI & automatisation",
+      "description": "Un concept de cabinet fictif d’intégration SI et d’automatisation à Tanger, avec quatre domaines d’expertise, un explorateur interactif de flux ERP–CRM–e-commerce, un comparatif de workflows manuel et cible, trois articles et un brief projet local en trois étapes.",
+      "tags": [
+        "Intégration SI",
+        "Automatisation",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil JONCTION aux tons ivoire et bleu nuit, avec des accents cobalt et un schéma blueprint reliant ERP, CRM, e-commerce et API externes"
+    }
   }
 ]
