@@ -16,7 +16,7 @@
     "url": "/nacre-demo/",
     "thumbnail": "/previews/nacre.jpg",
     "thumbnailAlt": "NACRE dental website homepage with ivory typography, teal accents and a dentist portrait",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 12000,
     "fr": {
       "subtitle": "Cabinet dentaire",
       "category": "Santé & médical",
@@ -47,7 +47,7 @@
     "url": "/trame-demo/",
     "thumbnail": "/previews/trame.jpg",
     "thumbnailAlt": "TRAME ERP website with editorial typography, terracotta accents and a warehouse photograph",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 13500,
     "fr": {
       "subtitle": "Conseil et intégration ERP",
       "category": "Logiciels & conseil",
@@ -78,7 +78,7 @@
     "url": "/aster-demo/",
     "thumbnail": "/previews/aster.jpg",
     "thumbnailAlt": "ASTER Vision ophthalmology homepage, with a cobalt-blue and white design and an illustrative eye examination",
-    "startingPriceMad": 8500,
+    "startingPriceMad": 10500,
     "fr": {
       "subtitle": "Cabinet d’ophtalmologie",
       "category": "Santé & médical",
@@ -109,7 +109,7 @@
     "url": "/meridien-demo/",
     "thumbnail": "/previews/meridien.jpg",
     "thumbnailAlt": "MÉRIDIEN GTM homepage with a deep plum background, ivory typography, and a three-part market, offer and trajectory diagram",
-    "startingPriceMad": 12000,
+    "startingPriceMad": 14500,
     "fr": {
       "subtitle": "Conseil en stratégie go-to-market B2B",
       "category": "Logiciels & conseil",
@@ -140,7 +140,7 @@
     "url": "/axone-demo/",
     "thumbnail": "/previews/axone.jpg",
     "thumbnailAlt": "AXONE Neurochirurgie homepage with navy and limestone tones, editorial serif typography and a fictional specialist consultation",
-    "startingPriceMad": 8500,
+    "startingPriceMad": 11500,
     "fr": {
       "subtitle": "Cabinet de neurochirurgie",
       "category": "Santé & médical",
@@ -171,7 +171,7 @@
     "url": "/relais-demo/",
     "thumbnail": "/previews/relais.jpg",
     "thumbnailAlt": "RELAIS CRM homepage with ivory and forest-green tones, lime accents and an interactive sales journey diagram",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 14000,
     "fr": {
       "subtitle": "Conseil CRM et Revenue Operations",
       "category": "Logiciels & conseil",
@@ -202,7 +202,7 @@
     "url": "/orbe-demo/",
     "thumbnail": "/previews/orbe.jpg",
     "thumbnailAlt": "ORBE Gastroentérologie homepage with ivory and terracotta tones, editorial serif typography and an illustrative consultation scene",
-    "startingPriceMad": 8500,
+    "startingPriceMad": 10500,
     "fr": {
       "subtitle": "Cabinet de gastroentérologie",
       "category": "Santé & médical",
@@ -233,7 +233,7 @@
     "url": "/echelle-demo/",
     "thumbnail": "/previews/echelle.jpg",
     "thumbnailAlt": "ÉCHELLE Data & BI homepage with chalk-white and violet tones, bold typography and a data transformation diagram with table and bar chart",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 12500,
     "fr": {
       "subtitle": "Conseil Data Analytics et Business Intelligence",
       "category": "Logiciels & conseil",
@@ -264,7 +264,7 @@
     "url": "/sona-demo/",
     "thumbnail": "/previews/sona.jpg",
     "thumbnailAlt": "SONA ENT practice homepage with ivory tones, terracotta accents, editorial serif typography and an illustrative consultation scene",
-    "startingPriceMad": 8500,
+    "startingPriceMad": 10500,
     "fr": {
       "subtitle": "Cabinet d’otorhinolaryngologie",
       "category": "Santé & médical",
@@ -295,7 +295,7 @@
     "url": "/metris-demo/",
     "thumbnail": "/previews/metris.jpg",
     "thumbnailAlt": "MÉTRIS laboratory homepage with teal and white tones, a photograph of sample tubes and a searchable analysis catalogue",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 13000,
     "fr": {
       "subtitle": "Laboratoire d’analyses médicales",
       "category": "Santé & médical",
@@ -326,7 +326,7 @@
     "url": "/jonction-demo/",
     "thumbnail": "/previews/jonction.jpg",
     "thumbnailAlt": "JONCTION homepage with ivory and navy tones, cobalt accents and a blueprint diagram connecting ERP, CRM, e-commerce and external APIs",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 12000,
     "fr": {
       "subtitle": "Conseil en intégration et automatisation des systèmes",
       "category": "Logiciels & conseil",
@@ -357,7 +357,7 @@
     "url": "/appui-demo/",
     "thumbnail": "/previews/appui.jpg",
     "thumbnailAlt": "APPUI Orthopédie homepage with cream and olive-green tones, bold typography and an illustrative orthopedic consultation",
-    "startingPriceMad": 8500,
+    "startingPriceMad": 11500,
     "fr": {
       "subtitle": "Cabinet de chirurgie orthopédique et traumatologique",
       "category": "Santé & médical",
@@ -388,7 +388,7 @@
     "url": "/calibre-demo/",
     "thumbnail": "/previews/calibre.jpg",
     "thumbnailAlt": "CALIBRE homepage with an ivory background, bold graphite typography, and a test validation report highlighting a failing boundary case",
-    "startingPriceMad": 10000,
+    "startingPriceMad": 13000,
     "fr": {
       "subtitle": "Conseil en assurance qualité logicielle et ingénierie des tests",
       "category": "Logiciels & conseil",
