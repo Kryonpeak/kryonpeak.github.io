@@ -370,5 +370,36 @@
       ],
       "thumbnailAlt": "Page d’accueil APPUI Orthopédie aux tons crème et vert olive, avec une typographie affirmée et une scène illustrative de consultation orthopédique."
     }
+  },
+  {
+    "id": "calibre",
+    "title": "CALIBRE QA",
+    "subtitle": "Software quality assurance & test engineering consulting",
+    "category": "Software & Consulting",
+    "specialty": "Software QA & test automation",
+    "description": "A fictional QA and software testing consultancy in Casablanca, with five expertise domains, four industry solution pages, an interactive boundary-value testing laboratory, four practical guides and a local three-step project brief generator.",
+    "tags": [
+      "Software QA",
+      "Test automation",
+      "Interactive tools"
+    ],
+    "pages": 37,
+    "published": "2026-12-28",
+    "url": "/calibre-demo/",
+    "thumbnail": "/previews/calibre.jpg",
+    "thumbnailAlt": "CALIBRE homepage with an ivory background, bold graphite typography, and a test validation report highlighting a failing boundary case",
+    "startingPriceMad": 10000,
+    "fr": {
+      "subtitle": "Conseil en assurance qualité logicielle et ingénierie des tests",
+      "category": "Logiciels & conseil",
+      "specialty": "QA logicielle & automatisation des tests",
+      "description": "Un concept de cabinet fictif de conseil en QA et tests logiciels à Casablanca, avec cinq domaines d’expertise, quatre pages de solutions, un laboratoire interactif de tests aux valeurs limites, quatre guides pratiques et un générateur de brief projet local en trois étapes.",
+      "tags": [
+        "Assurance qualité logicielle",
+        "Automatisation des tests",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil CALIBRE au fond ivoire, avec une typographie graphite affirmée et un rapport de validation mettant en évidence un cas limite en échec"
+    }
   }
 ]
