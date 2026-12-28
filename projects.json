@@ -339,5 +339,36 @@
       ],
       "thumbnailAlt": "Page d’accueil JONCTION aux tons ivoire et bleu nuit, avec des accents cobalt et un schéma blueprint reliant ERP, CRM, e-commerce et API externes"
     }
+  },
+  {
+    "id": "appui",
+    "title": "APPUI Orthopédie",
+    "subtitle": "Orthopedic surgery & traumatology practice",
+    "category": "Medical & Healthcare",
+    "specialty": "Orthopedics & traumatology",
+    "description": "A fictional orthopedic surgery and traumatology practice in Oujda, with five specialty domains, 15 detailed specialty pages, a practical consultation checklist, four educational articles and a simulated appointment journey.",
+    "tags": [
+      "Orthopedics",
+      "Local SEO",
+      "Appointment flow"
+    ],
+    "pages": 32,
+    "published": "2026-12-28",
+    "url": "/appui-demo/",
+    "thumbnail": "/previews/appui.jpg",
+    "thumbnailAlt": "APPUI Orthopédie homepage with cream and olive-green tones, bold typography and an illustrative orthopedic consultation",
+    "startingPriceMad": 8500,
+    "fr": {
+      "subtitle": "Cabinet de chirurgie orthopédique et traumatologique",
+      "category": "Santé & médical",
+      "specialty": "Orthopédie & traumatologie",
+      "description": "Un concept de cabinet fictif de chirurgie orthopédique et traumatologique à Oujda, avec cinq domaines de spécialité, 15 pages détaillées, une liste de préparation à la consultation, quatre articles éducatifs et un parcours de prise de rendez-vous simulé.",
+      "tags": [
+        "Orthopédie",
+        "SEO local",
+        "Prise de rendez-vous"
+      ],
+      "thumbnailAlt": "Page d’accueil APPUI Orthopédie aux tons crème et vert olive, avec une typographie affirmée et une scène illustrative de consultation orthopédique."
+    }
   }
 ]
