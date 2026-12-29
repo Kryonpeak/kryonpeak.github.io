@@ -401,5 +401,98 @@
       ],
       "thumbnailAlt": "Page d’accueil CALIBRE au fond ivoire, avec une typographie graphite affirmée et un rapport de validation mettant en évidence un cas limite en échec"
     }
+  },
+  {
+    "id": "strate",
+    "title": "STRATE Imagerie",
+    "subtitle": "Medical imaging centre",
+    "category": "Medical & Healthcare",
+    "specialty": "Radiology & medical imaging",
+    "description": "A fictional medical imaging centre in Agadir with five exam families, 14 dedicated examination pages, an interactive exam navigator, a searchable directory, a visit preparation checklist and a simulated appointment journey.",
+    "tags": [
+      "Medical imaging",
+      "Local SEO",
+      "Interactive tools"
+    ],
+    "pages": 31,
+    "published": "2026-12-29",
+    "url": "/strate-demo/",
+    "thumbnail": "/previews/strate.jpg",
+    "thumbnailAlt": "STRATE medical imaging centre homepage",
+    "startingPriceMad": 11500,
+    "fr": {
+      "subtitle": "Centre d’imagerie médicale",
+      "category": "Santé & médical",
+      "specialty": "Radiologie & imagerie médicale",
+      "description": "Un concept de centre fictif d’imagerie médicale à Agadir, avec cinq familles d’examens, 14 pages dédiées, un explorateur et un annuaire interactifs des examens, une liste de préparation à la visite et un parcours de rendez-vous simulé.",
+      "tags": [
+        "Imagerie médicale",
+        "SEO local",
+        "Outils interactifs"
+      ],
+      "thumbnailAlt": "Page d’accueil de STRATE Imagerie"
+    }
+  },
+  {
+    "id": "lisiere",
+    "title": "LISIÈRE",
+    "subtitle": "Wholesale textile catalogue",
+    "category": "Commerce & Industry",
+    "specialty": "Wholesale fabrics & B2B sourcing",
+    "description": "A B2B wholesale textile catalogue concept in Tangier for workshops, brands and resellers in Morocco and Europe. 53 page concepts available in French, Spanish and English (159 localized pages), 15 product references, 12 articles per language, filters and a local quote and sample-request builder.",
+    "tags": [
+      "B2B catalogue",
+      "Multilingual",
+      "Quote builder"
+    ],
+    "pages": 159,
+    "published": "2026-12-29",
+    "url": "/lisiere-demo/",
+    "thumbnail": "/previews/lisiere.jpg",
+    "thumbnailAlt": "LISIÈRE wholesale textile catalogue homepage",
+    "startingPriceMad": 16000,
+    "fr": {
+      "subtitle": "Catalogue de tissus en gros",
+      "category": "Commerce & industrie",
+      "specialty": "Textile en gros & sourcing B2B",
+      "description": "Un concept de catalogue B2B de tissus en gros à Tanger pour ateliers, marques et revendeurs au Maroc et en Europe. 53 concepts de pages déclinés en français, espagnol et anglais (159 pages localisées), 15 références, 12 articles par langue, filtres et préparateur de devis et de demandes d’échantillons.",
+      "tags": [
+        "Catalogue B2B",
+        "Multilingue",
+        "Demande de devis"
+      ],
+      "thumbnailAlt": "Page d’accueil du catalogue textile LISIÈRE"
+    }
+  },
+  {
+    "id": "spk-industrie",
+    "title": "SPK INDUSTRIE",
+    "subtitle": "Workwear, uniforms & safety equipment storefront",
+    "category": "Commerce & Industry",
+    "specialty": "Workwear & PPE",
+    "description": "A demonstration storefront for wholesale and retail uniforms and safety equipment in Tangier, with 24 product references, six product categories, sector pages, 12 articles, a simulated shopping cart and independent quote builder. No live purchases.",
+    "tags": [
+      "Product catalogue",
+      "Cart demo",
+      "B2B quotes"
+    ],
+    "pages": 65,
+    "published": "2026-12-29",
+    "url": "/spk-industrie-demo/",
+    "thumbnail": "/previews/spk-industrie.jpg",
+    "thumbnailAlt": "SPK INDUSTRIE workwear and safety equipment storefront homepage",
+    "startingPriceMad": 18000,
+    "fr": {
+      "subtitle": "Uniformes, vêtements professionnels & équipements de protection",
+      "category": "Commerce & industrie",
+      "specialty": "Uniformes & EPI",
+      "description": "Un concept de boutique de vente en gros et au détail d’uniformes et d’équipements de protection à Tanger, avec 24 références, six familles de produits, des pages sectorielles, 12 articles, un panier simulé et un préparateur de devis indépendant. Aucun achat réel.",
+      "tags": [
+        "Catalogue produits",
+        "Panier démo",
+        "Devis B2B"
+      ],
+      "thumbnailAlt": "Page d’accueil du catalogue d’uniformes et d’équipements de protection SPK INDUSTRIE"
+    }
   }
 ]
